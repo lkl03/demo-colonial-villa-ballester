@@ -1,2 +1,7 @@
-# demo-colonial-villa-ballester
-Demo web para COLONIAL VILLA BALLESTER — diseñada por eterlab.
+# COLONIAL VILLA BALLESTER
+
+Sitio web demo diseñado por [eterlab.](https://eterlab.co)
+
+## Editar
+
+Modificá `index.html` para personalizar el sitio.
